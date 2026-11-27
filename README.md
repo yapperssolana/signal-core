@@ -1,49 +1,39 @@
-# signal-core
-Open-source Solana &amp; Crypto Twitter (CT) signal &amp; narrative engine. Analyzes account posts, flags low-signal hype vs. verifiable proof, and formats structured outputs for Grok/LLM analysis. Built for @yappershub—separating real yappers from fake lappers. Zero wallet connect.
-```markdown
-# yappershub-signal-core 😈👅
+# Yo, I'm building @yappershub 😈👅
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](./LICENSE)
-[![Build: v1.0](https://img.shields.io/badge/Build-v1.0%20Live-F97316?style=for-the-badge)]()
-[![Network: Solana](https://img.shields.io/badge/Network-Solana-14F195?style=for-the-badge&logo=solana&logoColor=black)](https://solana.com)
-[![Grok: Integrated](https://img.shields.io/badge/Grok-Prompt%20Engine-111827?style=for-the-badge)](https://x.ai)
-[![Security: No Wallet Connect](https://img.shields.io/badge/Security-No%20Wallet%20Connect-EF4444?style=for-the-badge)]()
-[![Type: Open Source Utility](https://img.shields.io/badge/Type-Open%20Source-06B6D4?style=for-the-badge)]()
-[![Focus: CT Reputation](https://img.shields.io/badge/Focus-CT%20Reputation-8B5CF6?style=for-the-badge)]()
-[![Data: On--Chain Proof](https://img.shields.io/badge/Data-On--Chain%20Receipts-EAB308?style=for-the-badge)]()
-[![Community: Telegram](https://img.shields.io/badge/Telegram-Join%20Cabals-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ypperhub)
-[![X Account](https://img.shields.io/badge/X-@yappershub-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yappershub)
+Solana & Crypto Twitter (CT) signal tooling, open-source Python utilities, and Grok prompt pipelines. No wallet connects—just receipts, signal over noise, and shipping in public.
 
-Open-source Crypto Twitter (CT) & Solana signal engine built for **@yappershub**. Designed to separate real CT contributors ("yappers") from superficial account farmers ("lappers") by pairing engagement velocity with verifiable on-chain receipts and automated Grok scoring.
+### 🛠️ Stack & Tools
 
-**Zero wallet connections required.** Non-custodial, read-only telemetry and prompt engine.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+![Solana](https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white)
+![Grok](https://img.shields.io/badge/Grok-111827?style=for-the-badge)
 
----
+### 🔗 Links & Cabal
 
-## Architecture & Features
+[![X](https://img.shields.io/badge/X-@yappershub-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yappershub)
+[![Telegram](https://img.shields.io/badge/Telegram-t.me/ypperhub-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ypperhub)
+[![Repo](https://img.shields.io/badge/Repo-yappershub--signal--core-22C55E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/<your-username>/yappershub-signal-core)
 
-* **Signal vs. Hype Scoring:** Evaluates thread structures, post frequencies, and user replies to detect artificial engagement loops.
-* **On-Chain Receipt Matching:** Cross-references claimed trade setups or project contributions against real Solana transaction signatures.
-* **Grok Prompt Pipeline:** Structures scraped X posts into deterministic JSON payloads optimized for xAI's Grok API scoring.
-* **Zero-Friction Auditing:** Open-source architecture allowing full verification of rules without connecting web3 wallets or granting account write permissions.
+### ⚡ Quick Signal Check
 
----
+```python
+from signal_analyzer import build_grok_prompt
 
-## Project Structure
+posts = [
+    {
+        "id": "1",
+        "text": "Open-source CT signal check live. Zero wallet connects.",
+        "author": "yappershub",
+        "date": "2026-11-27",
+        "views": 2200,
+        "likes": 40,
+        "reposts": 5,
+    }
+]
 
-```text
-yappershub-signal-core/
-├── signal_analyzer.py      # Core text ingestion & signal classification logic
-├── grok_formatter.py       # JSON payload transformer for Grok prompt ingestion
-├── requirements.txt        # Minimal zero-dependency requirement set
-├── LICENSE                 # MIT License
-└── README.md               # Documentation & badge overview
-
-```
-
----
-
+print(build_grok_prompt("yappershub", posts))
 ## Quick Start
 
 1. **Clone the repository**
